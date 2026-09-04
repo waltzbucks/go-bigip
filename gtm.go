@@ -84,6 +84,7 @@ type GTMDatacenter struct {
 	Location         string `json:"location,omitempty"`
 	ProberFallback   string `json:"proberFallback,omitempty"`
 	ProberPreference string `json:"proberPreference,omitempty"`
+	ProberPool       string `json:"proberPool,omitempty"`
 }
 
 type Gtmmonitors struct {
